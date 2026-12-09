@@ -9,7 +9,7 @@ const Hero = () => {
           {/* Hero Image */}
           <img
             className="w-full h-full object-cover rounded-lg"
-            src="/hero__1.webp"
+            src="/images/hero__1.webp"
             alt="Dry fruits banner"
           />
 
@@ -43,7 +43,7 @@ const Hero = () => {
         <div className="relative">
           <img
             className="w-full h-full object-cover rounded-lg"
-            src="/hero__2.webp"
+            src="/images/hero__2.webp"
             alt="Pizza offer banner"
           />
           <div className="absolute top-[50%] left-8 sm:left-16 transform -translate-y-1/2 space-y-4 max-w-[470px] text-black">
@@ -67,7 +67,7 @@ const Hero = () => {
         <div className="relative">
           <img
             className="w-full h-full object-cover rounded-lg"
-            src="/hero__3.webp"
+            src="/images/hero__3.webp"
             alt="Chips offer banner"
           />
           <div className="absolute top-[50%] left-8 sm:left-16 transform -translate-y-1/2 space-y-4 max-w-[470px] text-black">

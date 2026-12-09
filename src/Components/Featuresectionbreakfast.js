@@ -6,31 +6,31 @@ import ProductCard from "./ProductCard";
 const data = [
   {
     id: 1,
-    img: "/product__5.webp",
+    img: "/images/product__5.webp",
     name: "Fresh Tomata",
     price: "₹400/kg",
   },
   {
     id: 2,
-    img: "/product__2.webp",
+    img: "/images/product__2.webp",
     name: "Crunchy Crisps",
     price: "₹300/dozen",
   },
   {
     id: 3,
-    img: "/product__3.webp",
+    img: "/images/product__3.webp",
     name: "Fresh Oranges",
     price: "₹200/kg",
   },
   {
     id: 4,
-    img: "/product__4.webp",
+    img: "/images/product__4.webp",
     name: "Fresh Mangoes",
     price: "₹100/kg",
   },
   {
     id: 5,
-    img: "/product__5.webp",
+    img: "/images/product__5.webp",
     name: "Fresh Grapes",
     price: "₹90/kg",
   },
@@ -60,7 +60,7 @@ const Featuresectionbreakfast = ({ onAddToCart }) => {
       <div className="grid sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-5 pt-8 gap-2">
         <img
           className="w-full h-full object-cover"
-          src="/feature__2.webp"
+          src="/images/feature__2.webp"
           alt="banner"
         />
       </div>

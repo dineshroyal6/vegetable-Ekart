@@ -4,31 +4,31 @@ import ProductCard from "./ProductCard";
 const data = [
   {
     id: 1,
-    img: "/product__1.webp",
+    img: "/images/product__1.webp",
     name: "Fresh Apples",
     price: "₹120/kg",
   },
   {
     id: 2,
-    img: "/product__2.webp",
+    img: "/images/product__2.webp",
     name: "Fresh Bananas",
     price: "₹50/dozen",
   },
   {
     id: 3,
-    img: "/product__3.webp",
+    img: "/images/product__3.webp",
     name: "Fresh Oranges",
     price: "₹80/kg",
   },
   {
     id: 4,
-    img: "/product__4.webp",
+    img: "/images/product__4.webp",
     name: "Fresh Mangoes",
     price: "₹150/kg",
   },
   {
     id: 5,
-    img: "/product__5.webp",
+    img: "/images/product__5.webp",
     name: "Fresh Grapes",
     price: "₹90/kg",
   },
@@ -64,7 +64,7 @@ const FeatureSectionFruits = ({ onAddToCart }) => {
       <div className="grid sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-5 pt-8 gap-2">
         <img
           className="w-full h-full object-cover"
-          src="/feature__1.webp"
+          src="/images/feature__1.webp"
           alt="banner"
         />
       </div>
